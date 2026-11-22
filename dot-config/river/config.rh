@@ -15,7 +15,11 @@ layout_config {
 env {
     SDL_VIDEODRIVER wayland,x11
     QT_QPA_PLATFORM wayland
-    ELECTRON_OZONE_PLATFORM_HINT wayland
+    QT_QPA_PLATFORMTHEME qt6ct
+    GTK_CSD 0
+    XDG_CURRENT_DESKTOP wlr
+    XDG_SESSION_TYPE wayland
+    XDG_SESSION_DESKTOP river   ELECTRON_OZONE_PLATFORM_HINT wayland
 }
 
 # TODO: fix easing
@@ -41,7 +45,7 @@ keybinds [
     super, Escape, pointerOp, xkill
     super, f, fullscreen, toggle, Focus
     super, Tab, focusWorkspace, PrevActive
-    super, v, floating, toggle, focus
+    super, v, floating, toggle, Focus
     super, s, layoutCommand, bsp, changeSplit
     super+shift, s, layoutCommand, bsp, changeSplit
     none, F12, overlay, toggle, -1
@@ -147,8 +151,8 @@ windowrules [
 ]
 
 pointer_binds [
-    super      , Left, startPointerOp, move
-    super+shift, Left, startPointerOp, resize
+    super      , Left, pointerOp, move
+    super+shift, Left, pointerOp, resize
 ]
 
 xcursor {
