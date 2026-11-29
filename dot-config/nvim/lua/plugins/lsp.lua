@@ -76,7 +76,7 @@ return {
         'lua_ls',
         'jedi_language_server',
         'jdtls',
-        'ltex',
+        'ltex_plus',
         'fennel_ls',
         'arduino_language_server',
         'ocamllsp',
@@ -159,8 +159,8 @@ return {
         end
       end
 
-      -- LTeX: Natural languages
-      vim.lsp.config.ltex = {
+      vim.lsp.config.ltex_plus = {
+        cmd = { 'ltex-ls-plus' },
         filetypes = {
           'NeogitCommitMessage',
           'bib',
